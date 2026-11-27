@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 
@@ -5,43 +6,68 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- ================= 1. SEO ON-PAGE (ALUNO: EDITE AQUI) ================= -->
-    <!-- Título ideal: 30 a 65 caracteres, incluindo a palavra-chave principal -->
+    <!-- 1. SEO ON-PAGE -->
     <title>Lezy | Compra, Venda e Serviços Automotivos</title>
 
-    <!-- Descrição ideal: 70 a 165 caracteres resumindo o valor e chamada para ação -->
     <meta name="description"
         content="Lezy: encontre carros seminovos selecionados, consulte opções de financiamento e conte com atendimento especializado. Conheça nosso estoque!">
+
     <meta name="keywords"
         content="carros seminovos, compra de carros, venda de veículos, financiamento de veículos, loja de carros, Lezy, Juiz de Fora">
+
     <meta name="author" content="Lezy">
+
     <link rel="canonical" href="https://letycianebarbosa.github.io/adm3/">
 
-    <!-- Open Graph (prévia ao compartilhar link no WhatsApp/Redes) -->
     <meta property="og:type" content="website">
     <meta property="og:title" content="Lezy | Compra e Venda de Carros">
     <meta property="og:description"
         content="Encontre seu próximo carro na Lezy. Veículos selecionados, atendimento transparente e opções para diferentes necessidades.">
 
     <link rel="icon"
-        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23f97316'/><text x='50' y='66' font-size='50' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold' >A</text></svg>">
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23f97316'/><text x='50' y='66' font-size='50' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'>L</text></svg>">
 
-    <!-- ================= 2. DADOS ESTRUTURADOS (SCHEMA.ORG) ================= -->
-    <!-- Troque "@type" conforme o nicho:
-       Academia: "SportsActivityLocation" | Jogos: "WebApplication"
-       Humanitário/ONG: "NGO" | Educação: "EducationalOrganization" | Loja: "AutoDealer" -->
+    <!-- 2. DADOS ESTRUTURADOS: LOJA -->
     <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "AutoDealer",
-    "name": "Lezy",
-    "description": "Lezy: loja de veículos seminovos com carros selecionados, atendimento especializado e opções de financiamento.",
-    "url": "https://letycianebarbosa.github.io/adm3/",
-    "address": { "@type": "PostalAddress", "addressLocality": "Juiz de Fora", "addressRegion": "MG", "addressCountry": "BR" }
-  }
-  </script>
+    {
+        "@context": "https://schema.org",
+        "@type": "AutoDealer",
+        "name": "Lezy",
+        "description": "Loja de veículos seminovos com carros selecionados, atendimento especializado e opções de financiamento.",
+        "url": "https://letycianebarbosa.github.io/adm3/",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Juiz de Fora",
+            "addressRegion": "MG",
+            "addressCountry": "BR"
+        }
+    }
+    </script>
 
-    <!-- ================= 3. ESTILOS CSS (TROQUE AS CORES EM :root) ================= -->
+    <!-- 3. DADOS ESTRUTURADOS: EXEMPLO DE VEÍCULO -->
+    <!-- Substitua os dados de exemplo pelas informações reais de cada anúncio. -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Vehicle",
+        "name": "Carro seminovo - exemplo",
+        "brand": {
+            "@type": "Brand",
+            "name": "Marca do veículo"
+        },
+        "model": "Modelo do veículo",
+        "vehicleModelDate": "2024",
+        "mileageFromOdometer": {
+            "@type": "QuantitativeValue",
+            "value": "25000",
+            "unitCode": "KMT"
+        },
+        "fuelType": "Flex",
+        "vehicleTransmission": "Manual"
+    }
+    </script>
+
+    <!-- 4. CSS -->
     <style>
         :root {
             --primaria: #f97316;
@@ -52,33 +78,34 @@
             --fundo: #ffffff;
             --alt: #f5f5f4;
             --borda: #d6d3d1;
+            --ok: #16a34a;
             --max: 1040px;
         }
 
         * {
             margin: 0;
             padding: 0;
-            box-sizing: border-box
+            box-sizing: border-box;
         }
 
         html {
-            scroll-behavior: smooth
+            scroll-behavior: smooth;
         }
 
         body {
             font-family: 'Segoe UI', system-ui, sans-serif;
             color: var(--texto);
             background: var(--fundo);
-            line-height: 1.6
+            line-height: 1.6;
         }
 
         a {
             color: var(--primaria);
-            text-decoration: none
+            text-decoration: none;
         }
 
         a:hover {
-            text-decoration: underline
+            text-decoration: underline;
         }
 
         .skip {
@@ -88,27 +115,26 @@
             background: var(--primaria);
             color: #fff;
             padding: 10px 16px;
-            z-index: 99
+            z-index: 99;
         }
 
         .skip:focus {
-            left: 0
+            left: 0;
         }
 
-        /* Cabeçalho e Navegação */
         header {
             position: sticky;
             top: 0;
             z-index: 50;
             background: rgba(255, 255, 255, .95);
             backdrop-filter: blur(6px);
-            border-bottom: 1px solid var(--borda)
+            border-bottom: 1px solid var(--borda);
         }
 
         .wrap {
             max-width: var(--max);
             margin: 0 auto;
-            padding: 0 18px
+            padding: 0 18px;
         }
 
         .head {
@@ -116,7 +142,7 @@
             align-items: center;
             justify-content: space-between;
             padding: 12px 18px;
-            gap: 12px
+            gap: 12px;
         }
 
         .logo {
@@ -125,7 +151,7 @@
             color: var(--texto);
             display: flex;
             align-items: center;
-            gap: 8px
+            gap: 8px;
         }
 
         .logo-box {
@@ -137,14 +163,14 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            font-weight: 900
+            font-weight: 900;
         }
 
         nav {
             display: flex;
             gap: 10px;
             align-items: center;
-            flex-wrap: wrap
+            flex-wrap: wrap;
         }
 
         nav a {
@@ -152,13 +178,13 @@
             font-weight: 600;
             font-size: .9rem;
             padding: 6px 10px;
-            border-radius: 6px
+            border-radius: 6px;
         }
 
         nav a:hover {
             background: var(--clara);
             color: var(--primaria-esc);
-            text-decoration: none
+            text-decoration: none;
         }
 
         .btn {
@@ -170,102 +196,100 @@
             font-weight: 700;
             border: none;
             cursor: pointer;
-            font-size: .92rem
+            font-size: .92rem;
         }
 
         .btn:hover {
             background: var(--primaria-esc);
-            text-decoration: none
+            text-decoration: none;
         }
 
         .btn-out {
             background: #fff;
             color: var(--primaria);
-            border: 2px solid var(--primaria)
+            border: 2px solid var(--primaria);
         }
 
-        /* Seções */
         section {
-            padding: 52px 0
+            padding: 52px 0;
         }
 
         .hero {
-            background: linear-gradient(135deg, var(--clara) 0%, #f8fafc 100%)
+            background: linear-gradient(135deg, var(--clara) 0%, #f8fafc 100%);
         }
 
         .grid2 {
             display: grid;
             grid-template-columns: 1.2fr 1fr;
             gap: 28px;
-            align-items: center
+            align-items: center;
         }
 
         .grid3 {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
             gap: 16px;
-            margin-top: 20px
+            margin-top: 20px;
         }
 
         h1 {
             font-size: clamp(1.7rem, 4vw, 2.4rem);
             line-height: 1.2;
-            margin-bottom: 12px
+            margin-bottom: 12px;
         }
 
         h2 {
             font-size: 1.5rem;
-            margin-bottom: 10px
+            margin-bottom: 10px;
         }
 
         h3 {
             font-size: 1.05rem;
-            margin-bottom: 6px
+            margin-bottom: 6px;
         }
 
         .card {
             background: #fff;
             border: 1px solid var(--borda);
             border-radius: 12px;
-            padding: 20px
+            padding: 20px;
         }
 
         .alt {
-            background: var(--alt)
+            background: var(--alt);
         }
 
         .lista {
             list-style: none;
             display: grid;
             gap: 8px;
-            margin-top: 10px
+            margin-top: 10px;
         }
 
         .lista li::before {
             content: '✓ ';
             color: var(--ok);
-            font-weight: 900
+            font-weight: 900;
         }
 
-        /* Formulário */
         .form-box {
             max-width: 540px;
             margin: 0 auto;
             background: #fff;
             border: 1px solid var(--borda);
             border-radius: 12px;
-            padding: 24px
+            padding: 24px;
         }
 
         .campo {
-            margin-bottom: 12px
+            margin-bottom: 12px;
         }
 
         .campo label {
             display: block;
             font-size: .82rem;
             font-weight: 700;
-            margin-bottom: 4px
+            margin-bottom: 4px;
         }
 
         .campo input,
@@ -275,7 +299,7 @@
             padding: 10px;
             border: 1px solid var(--borda);
             border-radius: 8px;
-            font: inherit
+            font: inherit;
         }
 
         .ok-msg {
@@ -287,7 +311,7 @@
             border-radius: 8px;
             margin-top: 10px;
             text-align: center;
-            font-weight: 700
+            font-weight: 700;
         }
 
         footer {
@@ -295,10 +319,10 @@
             color: #e7e5e4;
             padding: 30px 0;
             font-size: .86rem;
-            text-align: center
+            text-align: center;
         }
 
-        /* Painel Flutuante de Captura JSON (Didático) */
+        /* Painel de captura JSON */
         .fab {
             position: fixed;
             bottom: 18px;
@@ -312,7 +336,7 @@
             border: none;
             font-size: 1.3rem;
             cursor: pointer;
-            box-shadow: 0 6px 18px rgba(0, 0, 0, .3)
+            box-shadow: 0 6px 18px rgba(0, 0, 0, .3);
         }
 
         .dbg {
@@ -328,25 +352,25 @@
             border-radius: 12px;
             padding: 14px;
             font-size: .78rem;
-            display: none
+            display: none;
         }
 
         .dbg.on {
-            display: block
+            display: block;
         }
 
         .dbg-stat {
             display: flex;
             justify-content: space-between;
             padding: 4px 0;
-            border-bottom: 1px dashed #334155
+            border-bottom: 1px dashed #334155;
         }
 
         .dbg-btns {
             display: grid;
             grid-template-columns: 1fr 1fr;
             gap: 6px;
-            margin-top: 10px
+            margin-top: 10px;
         }
 
         .dbg-btns button {
@@ -357,13 +381,13 @@
             border-radius: 6px;
             cursor: pointer;
             font-size: .74rem;
-            font-weight: 700
+            font-weight: 700;
         }
 
         .dbg-btns button.pri {
             background: #ea580c;
-            border-color: #7c3aed;
-            color: #fff
+            border-color: #ea580c;
+            color: #fff;
         }
 
         .dbg textarea {
@@ -376,503 +400,417 @@
             border-radius: 6px;
             padding: 6px;
             font-family: monospace;
-            font-size: .68rem
+            font-size: .68rem;
         }
 
         @media(max-width:740px) {
             .grid2 {
-                grid-template-columns: 1fr
+                grid-template-columns: 1fr;
+            }
+
+            .head {
+                flex-direction: column;
+            }
+
+            nav {
+                justify-content: center;
             }
         }
     </style>
 </head>
 
 <body>
+
     <a href="#principal" class="skip">Pular para o conteúdo</a>
 
-    <!-- ================= 4. CABEÇALHO ================= -->
+    <!-- 5. CABEÇALHO -->
+    <header>
+        <div class="wrap head">
+            <a href="#" class="logo">
+                <span class="logo-box">L</span>
+                LEZY
+            </a>
 
+            <nav aria-label="Navegação principal">
+                <a href="#principal">Início</a>
+                <a href="#destaques">Destaques</a>
+                <a href="#conteudo">Sobre</a>
+                <a href="#contato">Contato</a>
+            </nav>
+        </div>
+    </header>
 
-    <!-- ================= 5. HERO (APRESENTAÇÃO + 1 ÚNICO H1) ================= -->
-    <section class="hero" data-section="hero">
-        <div class="wrap grid2">
-            <div>
-                <!-- USE APENAS UM <h1> POR PÁGINA COM SUA PALAVRA-CHAVE PRINCIPAL -->
-                <h1>Lezy: Compra e Venda de Carros Seminovos</h1>
-                <p style="color:var(--suave);margin:12px 0 20px">
-                    Encontre o veículo ideal para sua rotina. Trabalhamos com carros selecionados, atendimento transparente e suporte em cada etapa da compra.
+    <main id="principal">
+
+        <!-- 6. HERO -->
+        <section class="hero" data-section="hero">
+            <div class="wrap grid2">
+                <div>
+                    <h1>Lezy: Compra e Venda de Carros Seminovos</h1>
+
+                    <p style="color:var(--suave);margin:12px 0 20px">
+                        Encontre o veículo ideal para sua rotina. Trabalhamos com carros selecionados, atendimento transparente e suporte em cada etapa da compra.
+                    </p>
+
+                    <div style="display:flex;gap:10px;flex-wrap:wrap">
+                        <a href="#destaques" class="btn" data-track="cta-hero">Ver veículos →</a>
+                        <a href="#conteudo" class="btn btn-out" data-track="cta-saiba-mais">Conhecer a Lezy</a>
+                    </div>
+                </div>
+
+                <aside class="card">
+                    <h3>Por que escolher a Lezy?</h3>
+
+                    <ul class="lista">
+                        <li>Veículos selecionados e revisados</li>
+                        <li>Informações claras sobre cada veículo</li>
+                        <li>Atendimento próximo do primeiro contato à entrega</li>
+                        <li>Opções de financiamento</li>
+                    </ul>
+                </aside>
+            </div>
+        </section>
+
+        <!-- 7. DESTAQUES / SERVIÇOS / MODALIDADES -->
+        <section id="destaques" class="alt" data-section="destaques">
+            <div class="wrap">
+                <h2>Encontre o carro ideal</h2>
+
+                <p style="color:var(--suave)">
+                    Conheça nossas soluções para facilitar sua próxima compra.
                 </p>
-                <div style="display:flex;gap:10px;flex-wrap:wrap">
-                    <a href="#destaques" class="btn" data-track="cta-hero">Ver veículos →</a>
-                    <a href="#conteudo" class="btn btn-out" data-track="cta-saiba-mais">Conhecer a Lezy</a>
+
+                <div class="grid3">
+                    <article class="card">
+                        <h3>Carros seminovos</h3>
+                        <p>
+                            Veículos selecionados para quem busca qualidade, confiança e praticidade.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <h3>Financiamento</h3>
+                        <p>
+                            Consulte opções de financiamento e encontre uma alternativa adequada ao seu planejamento.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <h3>Atendimento especializado</h3>
+                        <p>
+                            Conte com suporte e informações durante todas as etapas da compra.
+                        </p>
+                    </article>
                 </div>
             </div>
-            <aside class="card">
-                <h3>Por que escolher a Lezy?</h3>
-                <ul class="lista">
-                    <li>Veículos selecionados e revisados</li>
-                    <li>Informações claras sobre cada veículo</li>
-                    <li>Atendimento próximo do primeiro contato à entrega</li>
-                </ul>
-            </aside>
-        </div>
-    </section>
+        </section>
 
-    <!-- ================= 6. DESTAQUES / SERVIÇOS / MODALIDADES ================= -->
-    <section id="destaques" class="alt" data-section="destaques">
-        <div class="wrap">
-            <h2>Encontre o carro ideal</h2>
-            <p style="color:var(--suave)">Conheça nossas opções e serviços para encontrar um veículo que combine com sua rotina.</p>
-            <div class="grid3">
-                <article class="card">
-                    <h3>🚗 Carros seminovos</h3>
-                    <p style="color:var(--suave)">Modelos selecionados para quem busca conforto, segurança e bom custo-benefício.</p>
-                </article>
-                <article class="card">
-                    <h3>💳 Financiamento</h3>
-                    <p style="color:var(--suave)">Consulte opções de financiamento e encontre uma condição adequada ao seu planejamento.</p>
-                </article>
-                <article class="card">
-                    <h3>🔧 Atendimento especializado</h3>
-                    <p style="color:var(--suave)">Nossa equipe ajuda você a comparar modelos e esclarecer dúvidas antes da compra.</p>
-                </article>
+        <!-- 8. SOBRE A LEZY -->
+        <section id="conteudo" data-section="conteudo">
+            <div class="wrap grid2">
+                <div>
+                    <h2>Sobre a Lezy: seu próximo carro começa aqui</h2>
+
+                    <p style="color:var(--suave);margin-top:12px">
+                        A Lezy trabalha para tornar a experiência de compra e venda de veículos mais simples, transparente e segura.
+                    </p>
+
+                    <p style="color:var(--suave);margin-top:12px">
+                        Nosso objetivo é ajudar cada cliente a encontrar um veículo que combine com suas necessidades, oferecendo informações claras, atendimento próximo e suporte durante a negociação.
+                    </p>
+                </div>
+
+                <aside class="card">
+                    <h3>Nosso compromisso</h3>
+
+                    <ul class="lista">
+                        <li>Transparência nas informações</li>
+                        <li>Atendimento humanizado</li>
+                        <li>Suporte durante a negociação</li>
+                        <li>Compromisso com a satisfação do cliente</li>
+                    </ul>
+                </aside>
             </div>
-        </div>
-    </section>
+        </section>
 
+        <!-- 9. FORMULÁRIO DE CONTATO -->
+        <section id="contato" class="alt" data-section="contato">
+            <div class="wrap">
+                <h2 style="text-align:center">Entre em contato</h2>
 
-    <!-- ================= 7. CONTEÚDO INFORMATIVO (AJUDA NO SEO!) ================= -->
-    <section id="conteudo" data-section="conteudo">
-        <div class="wrap" style="max-width:780px">
-            <article>
-                <h2>Sobre a Lezy: seu próximo carro começa aqui</h2>
-                <p style="color:var(--suave);margin:10px 0">
-                    A Lezy trabalha para tornar a compra do seu próximo carro mais simples e transparente. Reunimos veículos selecionados e informações importantes para ajudar você a escolher com tranquilidade.
+                <p style="text-align:center;color:var(--suave);margin-bottom:20px">
+                    Conte o que você procura. Nossa equipe poderá ajudar.
                 </p>
-                <h3>1. Opções para diferentes necessidades</h3>
-                <p style="color:var(--suave);margin-bottom:10px">
-                    Seja para o dia a dia, trabalho ou viagens, ajudamos você a encontrar um veículo que combine com sua rotina e seu orçamento. Consulte nossa equipe para conhecer os modelos disponíveis.
-                </p>
-                <h3>2. Como escolher seu próximo veículo?</h3>
-                <p style="color:var(--suave)">
-                    Explore os veículos disponíveis, informe o modelo ou a categoria de seu interesse no formulário abaixo e nossa equipe entrará em contato para conversar sobre disponibilidade, valores e condições.
-                </p>
-            </article>
-        </div>
-    </section>
 
-
-    <!-- ================= 8. FORMULÁRIO DE CONVERSÃO (CTA) ================= -->
-    <section id="contato" class="alt" data-section="contato">
-        <div class="wrap">
-            <div class="form-box">
-                <h2>Fale com a Lezy</h2>
-                <p style="color:var(--suave);font-size:.9rem;margin-bottom:14px">Preencha seus dados para consultar
-                    tamanhos, valores ou reservar suas peças.</p>
-                <form id="formProjeto">
-                    <div class="campo"><label for="nome">Nome *</label><input id="nome" required placeholder="Seu nome">
-                    </div>
-                    <div class="campo"><label for="email">E-mail *</label><input id="email" type="email"
-                            required placeholder="seuemail@email.com"></div>
+                <form class="form-box" id="formContato">
                     <div class="campo">
-                        <label for="interesse">Qual assunto deseja consultar?</label>
-                        <select id="interesse">
-                            <option value="Compra de veículo">Compra de veículo</option>
-                            <option value="Dúvidas sobre veículos">Dúvidas sobre veículos</option>
-                            <option value="Financiamento">Financiamento</option>
-                            <option value="Avaliação ou troca do meu carro">Avaliação ou troca do meu carro</option>
+                        <label for="nome">Nome completo</label>
+                        <input type="text" id="nome" name="nome" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="telefone">Telefone</label>
+                        <input type="tel" id="telefone" name="telefone">
+                    </div>
+
+                    <div class="campo">
+                        <label for="assunto">Assunto</label>
+                        <select id="assunto" name="assunto" required>
+                            <option value="">Selecione uma opção</option>
+                            <option value="compra">Quero comprar um veículo</option>
+                            <option value="duvidas">Tenho dúvidas</option>
+                            <option value="financiamento">Financiamento</option>
+                            <option value="troca">Quero oferecer meu veículo na troca</option>
                         </select>
                     </div>
+
                     <div class="campo">
-                        <label for="persona">Tipo de veículo</label>
-                        <select id="persona">
+                        <label for="veiculo">Tipo de veículo desejado</label>
+                        <select id="veiculo" name="veiculo">
+                            <option value="">Selecione</option>
                             <option value="hatch">Hatch</option>
                             <option value="sedan">Sedã</option>
                             <option value="suv">SUV</option>
-                            <option value="picape_outro">Picape ou outro</option>
+                            <option value="picape">Picape</option>
+                            <option value="outro">Outro</option>
                         </select>
                     </div>
-                    <div class="campo"><label for="msg">Conte o que procura (opcional)</label><textarea id="msg"
-                            rows="2"
-                            placeholder="Ex: Procuro um carro automático, econômico e com baixa quilometragem."></textarea>
+
+                    <div class="campo">
+                        <label for="mensagem">Mensagem</label>
+                        <textarea id="mensagem" name="mensagem" rows="4"
+                            placeholder="Conte um pouco sobre o que você procura..."></textarea>
                     </div>
-                    <button type="submit" class="btn" style="width:100%" data-track="form-submit">Enviar mensagem
-                        →</button>
-                    <div id="okMsg" class="ok-msg" role="status">✅ Mensagem enviada! Em breve nossa equipe entrará em contato.
+
+                    <button type="submit" class="btn">Enviar mensagem</button>
+
+                    <div class="ok-msg" id="mensagemSucesso" role="status">
+                        Mensagem registrada com sucesso!
                     </div>
                 </form>
             </div>
-        </div>
-    </section>
+        </section>
+
     </main>
 
+    <!-- 10. RODAPÉ -->
     <footer>
-        <div class="wrap">© 2026 Lezy — Compra e Venda de Veículos</div>
+        <div class="wrap">
+            <p><strong>LEZY</strong> — Compra, venda e serviços automotivos.</p>
+            <p>Juiz de Fora - MG</p>
+            <p>© 2026 Lezy. Todos os direitos reservados.</p>
+        </div>
     </footer>
 
-    <!-- ================= 9. BOTÃO FLUTUANTE DE TELEMETRIA & JSON ================= -->
-    <style>
-        .fab {
-            position: fixed;
-            bottom: 20px;
-            right: 20px;
-            width: 52px;
-            height: 52px;
-            border-radius: 50%;
-            background: #ea580c;
-            color: #fff;
-            border: none;
-            font-size: 22px;
-            cursor: pointer;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
-            z-index: 9999;
-        }
+    <!-- 11. PAINEL DE CAPTURA JSON -->
+    <button class="fab" id="dbgFab" aria-label="Abrir painel de telemetria"
+        title="Painel de telemetria">⚙</button>
 
-        .dbg {
-            display: none;
-            position: fixed;
-            bottom: 82px;
-            right: 20px;
-            width: 310px;
-            background: #141414;
-            color: #f0f0f0;
-            border: 1px solid #333;
-            border-radius: 10px;
-            padding: 14px;
-            font-family: sans-serif;
-            font-size: 13px;
-            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
-            z-index: 9999;
-        }
+    <div class="dbg" id="dbgBox">
+        <h3>Telemetria Lezy</h3>
 
-        .dbg.open {
-            display: block;
-        }
+        <div class="dbg-stat">
+            <span>Eventos registrados</span>
+            <strong id="stEv">0</strong>
+        </div>
 
-        .dbg-stat {
-            display: flex;
-            justify-content: space-between;
-            margin: 8px 0;
-            padding-bottom: 4px;
-            border-bottom: 1px solid #262626;
-        }
+        <div class="dbg-stat">
+            <span>Rolagem da página</span>
+            <strong id="stSc">0%</strong>
+        </div>
 
-        .dbg-btns {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 6px;
-            margin-top: 10px;
-        }
+        <div class="dbg-stat">
+            <span>Envios de formulário</span>
+            <strong id="stFm">0</strong>
+        </div>
 
-        .dbg-btns button {
-            padding: 6px;
-            border: 1px solid #444;
-            background: #222;
-            color: #fff;
-            border-radius: 5px;
-            cursor: pointer;
-            font-size: 12px;
-        }
+        <div class="dbg-btns">
+            <button id="btnVer">Ver JSON</button>
+            <button id="btnExp" class="pri">Exportar JSON</button>
+            <button id="btnImp">Importar JSON</button>
+            <button id="btnClr">Limpar dados</button>
+        </div>
 
-        .dbg-btns button.pri {
-            background: #ea580c;
-            border-color: #c2410c;
-        }
+        <input type="file" id="impFile" accept=".json,application/json"
+            style="display:none">
 
-        #dbgJson {
-            width: 100%;
-            height: 90px;
-            margin-top: 10px;
-            background: #0a0a0a;
-            color: #0f0;
-            border: 1px solid #333;
-            border-radius: 4px;
-            font-family: monospace;
-            font-size: 11px;
-            resize: none;
-        }
-    </style>
+        <textarea id="dbgJson" readonly
+            aria-label="Dados JSON da telemetria"></textarea>
+    </div>
 
+    <!-- 12. JAVASCRIPT: FORMULÁRIO -->
     <script>
-        const KEY = 'lezy_telemetry';
-        let data = JSON.parse(localStorage.getItem(KEY)) || { eventos: [], maxScroll: 0, forms: 0 };
+        const formContato = document.getElementById('formContato');
+        const mensagemSucesso = document.getElementById('mensagemSucesso');
 
-        const save = () => {
-            localStorage.setItem(KEY, JSON.stringify(data));
-            document.getElementById('stEv').textContent = data.eventos.length;
-            document.getElementById('stSc').textContent = data.maxScroll + '%';
-            document.getElementById('stFm').textContent = data.forms;
-        };
+        formContato.addEventListener('submit', function (event) {
+            event.preventDefault();
 
-        const logEvent = (tipo, detalhe = '') => {
-            data.eventos.push({ tipo, detalhe, hora: new Date().toISOString() });
-            save();
-        };
+            mensagemSucesso.style.display = 'block';
+            formContato.reset();
 
-        // Abrir/fechar painel
-        document.getElementById('dbgFab').onclick = () => {
-            document.getElementById('dbgBox').classList.toggle('open');
-            save();
-        };
-
-        // Rastrear Scroll máximo
-        window.addEventListener('scroll', () => {
-            const scrollPct = Math.round((window.scrollY / (document.documentElement.scrollHeight - window.innerHeight)) * 100) || 0;
-            if (scrollPct > data.maxScroll) { data.maxScroll = scrollPct; save(); }
+            setTimeout(() => {
+                mensagemSucesso.style.display = 'none';
+            }, 5000);
         });
-
-        // Rastrear envios de formulário (ex: newsletter, contato, checkout)
-        document.addEventListener('submit', (e) => {
-            data.forms++;
-            logEvent('form_submit', e.target.id || 'formulario');
-        });
-
-        // Rastrear cliques em botões/links importantes
-        document.addEventListener('click', (e) => {
-            if (e.target.closest('#dbgBox') || e.target.id === 'dbgFab') return;
-            if (e.target.tagName === 'BUTTON' || e.target.tagName === 'A') {
-                logEvent('click', e.target.innerText.trim().slice(0, 30));
-            }
-        });
-
-        // Botões do painel
-        document.getElementById('btnVer').onclick = () => {
-            document.getElementById('dbgJson').value = JSON.stringify(data, null, 2);
-        };
-
-        document.getElementById('btnExp').onclick = () => {
-            const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
-            const a = document.createElement('a');
-            a.href = URL.createObjectURL(blob);
-            a.download = 'telemetria-lezy.json';
-            a.click();
-        };
-
-        document.getElementById('btnImp').onclick = () => document.getElementById('impFile').click();
-        document.getElementById('impFile').onchange = (e) => {
-            const reader = new FileReader();
-            reader.onload = (ev) => { data = JSON.parse(ev.target.result); save(); document.getElementById('btnVer').click(); };
-            reader.readAsText(e.target.files[0]);
-        };
-
-        document.getElementById('btnClr').onclick = () => {
-            data = { eventos: [], maxScroll: 0, forms: 0 };
-            document.getElementById('dbgJson').value = '';
-            save();
-        };
-
-        save();
     </script>
 
-    <!-- ================= 10. JAVASCRIPT DE CAPTURA E EXPORTAÇÃO/IMPORTAÇÃO ================= -->
+    <!-- 13. JAVASCRIPT: TELEMETRIA E CAPTURA JSON -->
     <script>
-        (function () {
-            var CHAVE = 'buscaweb_aluno_analytics';
-            var sessId = 'sess_' + Date.now().toString(36);
-            var inicio = Date.now(), scrollMax = 0, secAtual = null, secIni = null, formIni = false, formEnv = false;
+        const CHAVE = 'lezy_telemetry';
 
-            function ler() {
-                try { return JSON.parse(localStorage.getItem(CHAVE) || '[]'); } catch (e) { return []; }
-            }
+        let dados = JSON.parse(localStorage.getItem(CHAVE)) || {
+            eventos: [],
+            rolagem: 0,
+            formularios: 0
+        };
 
-            function salvar(arr) {
-                try { localStorage.setItem(CHAVE, JSON.stringify(arr)); } catch (e) { }
-            }
+        function salvarDados() {
+            localStorage.setItem(CHAVE, JSON.stringify(dados));
+            atualizarPainel();
+        }
 
-            function reg(tipo, dados) {
-                var arr = ler();
-                arr.push({
-                    sessao: sessId,
-                    tipo: tipo,
-                    timestamp: Date.now(),
-                    url: location.href,
-                    viewport: { w: innerWidth, h: innerHeight },
-                    scrollY: scrollY,
-                    dados: dados || {}
-                });
-                salvar(arr);
-                atualizarUI();
-            }
-
-            function extrairSeoDom() {
-                var h1s = document.querySelectorAll('h1');
-                var imgs = Array.from(document.querySelectorAll('img'));
-                var noAlt = imgs.filter(function (i) { return !(i.getAttribute('alt') || '').trim(); }).length;
-                var txt = (document.body.innerText || '').replace(/\s+/g, ' ').trim();
-                return {
-                    title: document.title,
-                    metaDescription: document.querySelector('meta[name="description"]')?.content || '',
-                    canonical: document.querySelector('link[rel="canonical"]')?.href || '',
-                    htmlLang: document.documentElement.lang || '',
-                    hasViewport: !!document.querySelector('meta[name="viewport"]'),
-                    h1Count: h1s.length,
-                    h2Count: document.querySelectorAll('h2').length,
-                    h3Count: document.querySelectorAll('h3').length,
-                    totalImages: imgs.length,
-                    imagesWithoutAlt: noAlt,
-                    hasSchemaJsonLd: !!document.querySelector('script[type="application/ld+json"]'),
-                    ctaCount: document.querySelectorAll('[data-track],button,a.btn').length,
-                    wordCount: txt ? txt.split(' ').length : 0
-                };
-            }
-
-            reg('page_view', { titulo: document.title, empresa: 'Lezy' });
-
-            addEventListener('scroll', function () {
-                var h = document.documentElement.scrollHeight - innerHeight;
-                var p = h > 0 ? Math.round((scrollY / h) * 100) : 0;
-                if (p > scrollMax) {
-                    scrollMax = p;
-                    if (p % 25 === 0) reg('scroll', { profundidade: p });
-                    atualizarUI();
-                }
-            }, { passive: true });
-
-            document.addEventListener('click', function (e) {
-                if (e.target.closest('#dbgBox') || e.target.closest('#dbgFab')) return;
-                var cta = e.target.closest('[data-track]');
-                if (cta) {
-                    reg('cta_click', {
-                        track: cta.getAttribute('data-track'),
-                        estilo: cta.getAttribute('data-estilo') || '',
-                        texto: (cta.textContent || '').trim().slice(0, 40),
-                        x: e.clientX,
-                        y: e.clientY
-                    });
-                }
-                reg('click', { x: e.clientX, y: e.clientY, scrollY: scrollY });
+        function registrarEvento(tipo, detalhe = '') {
+            dados.eventos.push({
+                tipo: tipo,
+                detalhe: detalhe,
+                data: new Date().toISOString()
             });
 
-            if ('IntersectionObserver' in window) {
-                var obs = new IntersectionObserver(function (ents) {
-                    ents.forEach(function (en) {
-                        var n = en.target.getAttribute('data-section');
-                        if (!n) return;
-                        if (en.isIntersecting) {
-                            if (secAtual && secIni) {
-                                reg('time_on_section', { secao: secAtual, duracao_s: Math.round((Date.now() - secIni) / 1000) });
-                            }
-                            secAtual = n;
-                            secIni = Date.now();
-                        } else if (secAtual === n && secIni) {
-                            reg('time_on_section', { secao: n, duracao_s: Math.round((Date.now() - secIni) / 1000) });
-                            secAtual = null;
-                            secIni = null;
-                        }
-                    });
-                }, { threshold: 0.45 });
-                document.querySelectorAll('[data-section]').forEach(function (s) { obs.observe(s); });
+            salvarDados();
+        }
+
+        function atualizarPainel() {
+            document.getElementById('stEv').textContent = dados.eventos.length;
+            document.getElementById('stSc').textContent = dados.rolagem + '%';
+            document.getElementById('stFm').textContent = dados.formularios;
+        }
+
+        // Captura de cliques
+        document.addEventListener('click', function (event) {
+            const elemento = event.target.closest('[data-track]');
+
+            if (elemento) {
+                registrarEvento('clique', elemento.dataset.track);
             }
+        });
 
-            var form = document.getElementById('formProjeto');
-            if (form) {
-                form.addEventListener('input', function () {
-                    if (!formIni) { formIni = true; reg('form_start', {}); }
-                });
+        // Captura de rolagem
+        let maiorRolagem = 0;
 
-                form.addEventListener('submit', function (e) {
-                    e.preventDefault();
-                    formEnv = true;
-                    var nome = (document.getElementById('nome')?.value || '').trim();
-                    var email = (document.getElementById('email')?.value || '').trim();
-                    var msg = (document.getElementById('msg')?.value || '').trim();
-                    var servico = document.getElementById('interesse')?.value || '';
-                    var personaHint = document.getElementById('persona')?.value || 'Hatch, sedã, SUV ou picape';
+        window.addEventListener('scroll', function () {
+            const alturaTotal = document.documentElement.scrollHeight - window.innerHeight;
 
-                    reg('form_submit', {
-                        nome_mascarado: nome ? nome.split(' ')[0] + ' ***' : '***',
-                        email_mascarado: email.indexOf('@') > -1 ? email.slice(0, 2) + '***@' + email.split('@')[1] : '***',
-                        telefone_mascarado: '—',
-                        servico: servico,
-                        persona_hint: personaHint,
-                        tem_mensagem: msg.length > 0,
-                        tamanho_mensagem: msg.length
-                    });
+            if (alturaTotal <= 0) return;
 
-                    var okMsg = document.getElementById('okMsg');
-                    if (okMsg) okMsg.style.display = 'block';
-                    form.reset();
-                });
+            const porcentagem = Math.round((window.scrollY / alturaTotal) * 100);
+
+            if (porcentagem > maiorRolagem) {
+                maiorRolagem = porcentagem;
+                dados.rolagem = maiorRolagem;
+                salvarDados();
             }
+        });
 
-            addEventListener('beforeunload', function () {
-                if (formIni && !formEnv) reg('form_abandon', {});
-                reg('exit', { duracao_total_s: Math.round((Date.now() - inicio) / 1000), scroll_max: scrollMax });
-            });
+        // Captura de envio do formulário
+        formContato.addEventListener('submit', function () {
+            dados.formularios++;
+            registrarEvento('formulario', 'contato');
+        });
 
-            function atualizarUI() {
-                var arr = ler();
-                var stEv = document.getElementById('stEv');
-                var stSc = document.getElementById('stSc');
-                var stFm = document.getElementById('stFm');
-                if (stEv) stEv.textContent = arr.length;
-                if (stSc) stSc.textContent = scrollMax + '%';
-                if (stFm) stFm.textContent = arr.filter(function (x) { return x.tipo === 'form_submit'; }).length;
-            }
+        // Abrir e fechar painel
+        const dbgFab = document.getElementById('dbgFab');
+        const dbgBox = document.getElementById('dbgBox');
 
-            var fab = document.getElementById('dbgFab');
-            var box = document.getElementById('dbgBox');
-            if (fab && box) {
-                fab.onclick = function () { box.classList.toggle('on'); atualizarUI(); };
-            }
+        dbgFab.addEventListener('click', function () {
+            dbgBox.classList.toggle('on');
+        });
 
-            var btnVer = document.getElementById('btnVer');
-            if (btnVer) {
-                btnVer.onclick = function () {
-                    var ta = document.getElementById('dbgJson');
-                    if (ta) ta.value = JSON.stringify({ schema: 'BuscaWeb-Site-Telemetry', seoMeta: extrairSeoDom(), eventos: ler() }, null, 2);
-                };
-            }
+        // Visualizar JSON
+        document.getElementById('btnVer').addEventListener('click', function () {
+            document.getElementById('dbgJson').value =
+                JSON.stringify(dados, null, 2);
+        });
 
-            var btnExp = document.getElementById('btnExp');
-            if (btnExp) {
-                btnExp.onclick = function () {
-                    var payload = { schema: 'BuscaWeb-Site-Telemetry', exportedAt: new Date().toISOString(), seoMeta: extrairSeoDom(), eventos: ler() };
-                    var a = document.createElement('a');
-                    a.href = URL.createObjectURL(new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' }));
-                    a.download = 'telemetria-lezy-' + sessId + '.json';
-                    a.click();
-                };
-            }
+        // Exportar JSON
+        document.getElementById('btnExp').addEventListener('click', function () {
+            const arquivo = new Blob(
+                [JSON.stringify(dados, null, 2)],
+                { type: 'application/json' }
+            );
 
-            var btnImp = document.getElementById('btnImp');
-            var impFile = document.getElementById('impFile');
-            if (btnImp && impFile) {
-                btnImp.onclick = function () { impFile.click(); };
-                impFile.onchange = function (e) {
-                    var f = e.target.files[0];
-                    if (!f) return;
-                    var rd = new FileReader();
-                    rd.onload = function () {
-                        try {
-                            var parsed = JSON.parse(rd.result);
-                            var incoming = Array.isArray(parsed) ? parsed : (Array.isArray(parsed.eventos) ? parsed.eventos : null);
-                            if (!incoming) return alert('JSON inválido.');
-                            var atual = ler();
-                            salvar(atual.concat(incoming));
-                            atualizarUI();
-                            alert('✅ ' + incoming.length + ' evento(s) importado(s) para o localStorage!');
-                        } catch (err) { alert('Erro ao ler JSON: ' + err.message); }
-                    };
-                    rd.readAsText(f);
-                };
-            }
+            const url = URL.createObjectURL(arquivo);
+            const link = document.createElement('a');
 
-            var btnClr = document.getElementById('btnClr');
-            if (btnClr) {
-                btnClr.onclick = function () {
-                    if (confirm('Limpar eventos locais?')) {
-                        localStorage.removeItem(CHAVE);
-                        var ta = document.getElementById('dbgJson');
-                        if (ta) ta.value = '';
-                        atualizarUI();
+            link.href = url;
+            link.download = 'telemetria-lezy.json';
+            link.click();
+
+            URL.revokeObjectURL(url);
+        });
+
+        // Importar JSON
+        document.getElementById('btnImp').addEventListener('click', function () {
+            document.getElementById('impFile').click();
+        });
+
+        document.getElementById('impFile').addEventListener('change', function (event) {
+            const arquivo = event.target.files[0];
+
+            if (!arquivo) return;
+
+            const leitor = new FileReader();
+
+            leitor.onload = function () {
+                try {
+                    const importado = JSON.parse(leitor.result);
+
+                    if (!Array.isArray(importado.eventos) ||
+                        typeof importado.rolagem !== 'number' ||
+                        typeof importado.formularios !== 'number') {
+                        throw new Error('Formato inválido');
                     }
+
+                    dados = importado;
+                    salvarDados();
+
+                    document.getElementById('dbgJson').value =
+                        JSON.stringify(dados, null, 2);
+
+                    alert('Dados importados com sucesso!');
+                } catch (erro) {
+                    alert('Não foi possível importar. Verifique o arquivo JSON.');
+                }
+
+                event.target.value = '';
+            };
+
+            leitor.readAsText(arquivo);
+        });
+
+        // Limpar dados
+        document.getElementById('btnClr').addEventListener('click', function () {
+            if (confirm('Deseja realmente apagar todos os dados da telemetria?')) {
+                dados = {
+                    eventos: [],
+                    rolagem: 0,
+                    formularios: 0
                 };
+
+                maiorRolagem = 0;
+                salvarDados();
+
+                document.getElementById('dbgJson').value = '';
             }
+        });
 
-            atualizarUI();
-        })();
+        atualizarPainel();
     </script>
-</body>
 
+</body>
 </html>
